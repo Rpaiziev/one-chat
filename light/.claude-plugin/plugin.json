@@ -1,0 +1,7 @@
+{
+  "name": "one-chat-light",
+  "version": "0.1.0",
+  "description": "Save the state of a long chat to a short note you can read and correct, clear the chat, and go on from the note.",
+  "author": { "name": "Rpaiziev" },
+  "license": "MIT"
+}
