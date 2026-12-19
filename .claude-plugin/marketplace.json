@@ -1,0 +1,12 @@
+{
+  "name": "one-chat",
+  "description": "The one-chat plugin for Claude Code",
+  "owner": { "name": "one-chat contributors" },
+  "plugins": [
+    {
+      "name": "one-chat",
+      "source": "./",
+      "description": "Stay in one long chat without paying for its whole history on every step: save a short note, clear, and go on."
+    }
+  ]
+}
